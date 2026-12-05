@@ -1,0 +1,41 @@
+{
+  "name": "Aubaine Ciné+ — films, séries et où les regarder",
+  "short_name": "Aubaine Ciné+",
+  "description": "Découvre films et séries, trouve où les regarder légalement, tiens ta watchlist et parraine tes amis.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#07070d",
+  "theme_color": "#07070d",
+  "categories": ["entertainment", "video"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Explorer",
+      "url": "/explorer",
+      "description": "Rechercher un film ou une série"
+    },
+    {
+      "name": "Ma liste",
+      "url": "/bibliotheque",
+      "description": "Retrouver ma watchlist"
+    }
+  ]
+}
