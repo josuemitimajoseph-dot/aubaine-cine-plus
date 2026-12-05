@@ -1,0 +1,12 @@
+{
+  "name": "aubaine-cine-plus-api",
+  "main": "server-worker.mjs",
+  "compatibility_date": "2026-12-02",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aubaine-cine",
+      "database_id": "856b51f9-1ca0-4b86-b843-1df68a8627ed"
+    }
+  ]
+}
