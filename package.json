@@ -1,0 +1,43 @@
+{
+  "name": "aubaine-cine-plus",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Aubaine Ciné+ - decouverte de films et series, ou regarder legalement, watchlist et parrainage.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "node --env-file-if-exists=.env --watch server/index.mjs",
+    "dev:web": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && npm run build",
+    "shots": "node scripts/shots.mjs",
+    "check": "node scripts/check-flows.mjs",
+    "remotion:dev": "remotion studio src/remotion/index.ts",
+    "remotion:render": "remotion render src/remotion/index.ts Publicite dist/video/pub-aubaine.mp4 --image-format jpeg",
+    "remotion:render:vertical": "remotion render src/remotion/index.ts PubliciteVertical dist/video/pub-aubaine-vertical.mp4 --image-format jpeg",
+    "remotion:render:finale": "remotion render src/remotion/index.ts PubliciteFinale dist/video/AUBAINE-ZIRA-FINALE.mp4 --image-format jpeg",
+    "remotion:render:finale:vertical": "remotion render src/remotion/index.ts PubliciteFinaleVertical dist/video/AUBAINE-ZIRA-FINALE-VERTICAL.mp4 --image-format jpeg",
+    "remotion:render:finale:4k": "remotion render src/remotion/index.ts PubliciteFinale4K dist/video/AUBAINE-ZIRA-FINALE-4K.mp4 --image-format jpeg --concurrency=1",
+    "remotion:render:finale:vertical:4k": "remotion render src/remotion/index.ts PubliciteFinaleVertical4K dist/video/AUBAINE-ZIRA-FINALE-VERTICAL-4K.mp4 --image-format jpeg --concurrency=1",
+    "remotion:upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.547",
+    "hyperframes": "^0.9.99",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1",
+    "remotion": "^4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.2",
+    "puppeteer-core": "^25.18.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.4"
+  }
+}
